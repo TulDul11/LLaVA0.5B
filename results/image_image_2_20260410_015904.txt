@@ -1,0 +1,23 @@
+============================================================
+LLaVA OneVision — Image Benchmark Results
+============================================================
+Timestamp      : 2026-04-10 01:59:04
+Image          : test_images/image_2.png
+Prompt         : Describe this image in detail.
+------------------------------------------------------------
+Hardware
+  Device       : CUDA
+  GPU          : NVIDIA GeForce RTX 4060 Laptop GPU
+  VRAM used    : 8.13 GB / 8.00 GB
+------------------------------------------------------------
+Performance
+  Model load   : 4.88s
+  Inference    : 44.15s
+  Tokens out   : 89
+  Tokens/sec   : 2.0
+------------------------------------------------------------
+Output
+
+This is a candid photograph of a group of young men engaged in an indoor basketball game. The players are wearing athletic attire, with some in blue jerseys and others in black shirts. One player in the foreground has the number 43 on his jersey, while another player's jersey displays the number 8. They appear to be running or moving quickly across the court, suggesting they are either playing defense or advancing towards the basket. The gymnasium setting includes wooden flooring, padded walls, and bleachers visible in the background. There is no text present in the image.
+
+============================================================

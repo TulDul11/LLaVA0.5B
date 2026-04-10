@@ -1,0 +1,27 @@
+============================================================
+LLaVA OneVision — Image Benchmark Results
+============================================================
+Timestamp      : 2026-04-10 01:57:45
+Image          : test_images/image_1.png
+Prompt         : Describe this image in detail.
+------------------------------------------------------------
+Hardware
+  Device       : CUDA
+  GPU          : NVIDIA GeForce RTX 4060 Laptop GPU
+  VRAM used    : 4.06 GB / 8.00 GB
+------------------------------------------------------------
+Performance
+  Model load   : 2.33s
+  Inference    : 5.26s
+  Tokens out   : 173
+  Tokens/sec   : 32.9
+------------------------------------------------------------
+Output
+
+The image is a 3D-rendered scene of an urban intersection. The perspective appears to be from above, providing a bird's-eye view of the area. In the center of the intersection, there are multiple traffic lights and pedestrian crossing signals, all in black and white colors. The road markings include arrows indicating direction for vehicles and pedestrians.
+
+On either side of the intersection, there are buildings with various storefronts. To the left, there is a building with large windows and signage that includes red and yellow colors. Adjacent to it on the right is another building with a green signboard displaying text and images. There is also a structure resembling a bus stop or waiting area with a canopy.
+
+In the background, there are trees and what appears to be a tunnel entrance on the left side of the image. The overall color palette consists of grays, greens, and browns, giving the scene a somewhat muted appearance. There are no visible texts other than the signs on the buildings.
+
+============================================================

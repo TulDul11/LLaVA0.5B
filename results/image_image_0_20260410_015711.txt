@@ -1,0 +1,23 @@
+============================================================
+LLaVA OneVision — Image Benchmark Results
+============================================================
+Timestamp      : 2026-04-10 01:57:11
+Image          : test_images/image_0.png
+Prompt         : Describe this image in detail.
+------------------------------------------------------------
+Hardware
+  Device       : CUDA
+  GPU          : NVIDIA GeForce RTX 4060 Laptop GPU
+  VRAM used    : 6.43 GB / 8.00 GB
+------------------------------------------------------------
+Performance
+  Model load   : 2.50s
+  Inference    : 7.30s
+  Tokens out   : 72
+  Tokens/sec   : 9.9
+------------------------------------------------------------
+Output
+
+The image is a digital illustration featuring two male characters in an industrial setting. The character on the left, dressed in a black suit with green accents and a name badge, holds up a piece of paper, while the one on the right wears a white lab coat with green trim and also has a name badge. Both characters have glasses and are looking towards something out of frame to their right. The background is filled with complex machinery and glowing green lights, suggesting a futuristic or high-tech environment.
+
+============================================================

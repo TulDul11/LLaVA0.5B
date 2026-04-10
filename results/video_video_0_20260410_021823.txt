@@ -1,0 +1,31 @@
+============================================================
+LLaVA OneVision — Video Benchmark Results
+============================================================
+Timestamp      : 2026-04-10 02:18:23
+Video          : test_videos/video_0.mp4
+Prompt         : Describe what is happening in this video.
+------------------------------------------------------------
+Video Info
+  Resolution   : 2560x1440
+  FPS          : 30.0
+  Duration     : 6.8s
+  Total frames : unknown
+  Sampled      : 1 frames
+------------------------------------------------------------
+Hardware
+  Device       : CUDA
+  GPU          : NVIDIA GeForce RTX 4060 Laptop GPU
+  VRAM used    : 8.24 GB / 8.00 GB
+------------------------------------------------------------
+Performance
+  Model load   : 2.32s
+  Frame sample : 0.07s
+  Inference    : 45.24s
+  Tokens out   : 55
+  Tokens/sec   : 1.2
+------------------------------------------------------------
+Output
+
+The video features a serene outdoor setting with an open book placed on a wooden table. The focus is on the book, which has its pages spread out and appears to be in good condition. In the background, there are two vases filled with purple flowers, adding a touch of color and natural beauty to the scene. The overall atmosphere suggests tranquility and leisurely reading, possibly during a peaceful afternoon spent outdoors.
+
+============================================================
